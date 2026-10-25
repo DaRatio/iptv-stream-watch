@@ -1,0 +1,40 @@
+[Unit]
+Description=Stream Watch local IPTV availability dashboard
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=iptvmonitor
+Group=iptvmonitor
+WorkingDirectory=/srv/iptv-monitor
+ExecStart=/usr/bin/python3 /srv/iptv-monitor/app/monitor.py --bind 127.0.0.1 --port 8791
+LoadCredentialEncrypted=iptv-login:/etc/credstore.encrypted/iptv-login.cred
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=10
+KillMode=control-group
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/srv/iptv-monitor/data/monitor /srv/iptv-monitor/data/single-test.lock
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+CapabilityBoundingSet=
+LimitCORE=0
+MemoryMax=192M
+TasksMax=40
+Environment=PYTHONDONTWRITEBYTECODE=1
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

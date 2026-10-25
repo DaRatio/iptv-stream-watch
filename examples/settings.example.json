@@ -1,0 +1,15 @@
+{
+  "initial_test_endpoint": "https://stream-one.example.com/",
+  "reference_endpoint": "https://stream-one.example.com/",
+  "channel_category": "Sample Channels",
+  "channel_category_prefix": "Sample",
+  "endpoint_group": "primary",
+  "allowed_dashboard_hosts": [
+    "localhost",
+    "127.0.0.1"
+  ],
+  "allowed_client_networks": [
+    "127.0.0.0/8",
+    "::1/128"
+  ]
+}

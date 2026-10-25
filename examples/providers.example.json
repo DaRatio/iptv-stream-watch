@@ -1,0 +1,7 @@
+{
+  "entries": [
+    {"url":"https://stream-one.example.com/","groups":["primary"]},
+    {"url":"https://stream-two.example.com/","groups":[]},
+    {"url":"https://vpn.example.com/","groups":["VPN"],"disabled":true}
+  ]
+}

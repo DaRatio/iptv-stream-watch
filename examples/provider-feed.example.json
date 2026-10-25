@@ -1,0 +1,5 @@
+{
+  "url":"https://example.com/your-provider-hosts.txt",
+  "default_groups":[],
+  "minimum_hosts":1
+}

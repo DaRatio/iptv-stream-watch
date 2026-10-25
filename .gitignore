@@ -1,0 +1,24 @@
+# Private deployment configuration, credentials, inventories and operational data
+/config/
+/data/
+/logs/
+/backups/
+/app/endpoints.json
+**/*.cred
+**/*.key
+**/.env*
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/*.sqlite*
+**/*.db
+**/*.log
+# Source-side change backups and snapshots
+**/*.pre-*
+**/*.bak
+**/*.backup*
+**/*~
+/README.md.pre-*
+# Do not commit local host-feed configuration
+**/*host-feed*.json
+**/*provider-feed*.json

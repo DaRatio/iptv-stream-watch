@@ -1,0 +1,4 @@
+# One host URL per line. Prefix # to disable a host.
+https://stream-one.example.com
+https://stream-two.example.com
+# https://disabled.example.com
